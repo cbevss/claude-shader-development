@@ -1,0 +1,23 @@
+{
+  "comment": "Uniform values for glsl_harness.py --uniforms-file. Colours here are LINEAR RGB.",
+  "uniforms": {
+    "uBase": {
+      "value": [0.003347, 0.005182, 0.014444],
+      "space": "linear",
+      "note": "#0b1020"
+    },
+    "uRim": {
+      "value": [0.158961, 0.473531, 1.0],
+      "space": "linear",
+      "note": "#6fb7ff"
+    },
+    "uPower": {
+      "value": 3.0,
+      "range": [1.0, 8.0]
+    },
+    "uStrength": {
+      "value": 1.4,
+      "range": [0.0, 4.0]
+    }
+  }
+}
